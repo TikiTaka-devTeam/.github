@@ -23,7 +23,7 @@
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 
-2026 캡스톤디자인 프로젝트 · 2026 캡스톤디자인 경진대회 장려상
+2026 캡스톤디자인 프로젝트 · 2026 캡스톤디자인 경진대회 장려상 · 2026 캡스톤 페스티벌 우수상
 
 </div>
 
